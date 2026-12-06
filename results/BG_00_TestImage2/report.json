@@ -1,0 +1,642 @@
+[
+  {
+    "stencil": 1,
+    "name": "side_cover",
+    "group": "side_cover",
+    "visible_px": 0,
+    "edge_score": 0,
+    "coverage": 0,
+    "offset_dx": 0,
+    "offset_dy": 0,
+    "shape_score": null,
+    "deep_sim": null,
+    "confidence": 0,
+    "status": "NOT_VISIBLE",
+    "bbox": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "stencil": 2,
+    "name": "box",
+    "group": "box",
+    "visible_px": 0,
+    "edge_score": 0,
+    "coverage": 0,
+    "offset_dx": 0,
+    "offset_dy": 0,
+    "shape_score": null,
+    "deep_sim": null,
+    "confidence": 0,
+    "status": "NOT_VISIBLE",
+    "bbox": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "stencil": 3,
+    "name": "slanted_plate",
+    "group": "slanted_plate",
+    "visible_px": 0,
+    "edge_score": 0,
+    "coverage": 0,
+    "offset_dx": 0,
+    "offset_dy": 0,
+    "shape_score": null,
+    "deep_sim": null,
+    "confidence": 0,
+    "status": "NOT_VISIBLE",
+    "bbox": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "stencil": 4,
+    "name": "small_washer_2",
+    "group": "small_washer",
+    "visible_px": 0,
+    "edge_score": 0,
+    "coverage": 0,
+    "offset_dx": 0,
+    "offset_dy": 0,
+    "shape_score": null,
+    "deep_sim": null,
+    "confidence": 0,
+    "status": "NOT_VISIBLE",
+    "bbox": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "stencil": 5,
+    "name": "small_washer_1",
+    "group": "small_washer",
+    "visible_px": 0,
+    "edge_score": 0,
+    "coverage": 0,
+    "offset_dx": 0,
+    "offset_dy": 0,
+    "shape_score": null,
+    "deep_sim": null,
+    "confidence": 0,
+    "status": "NOT_VISIBLE",
+    "bbox": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "stencil": 6,
+    "name": "large_washer_5",
+    "group": "large_washer",
+    "visible_px": 3773,
+    "edge_score": 0.957,
+    "coverage": 1.0,
+    "offset_dx": 0,
+    "offset_dy": 0,
+    "shape_score": null,
+    "deep_sim": null,
+    "confidence": 0.957,
+    "status": "PRESENT",
+    "bbox": [
+      1280,
+      926,
+      111,
+      93
+    ]
+  },
+  {
+    "stencil": 7,
+    "name": "large_washer_4",
+    "group": "large_washer",
+    "visible_px": 4063,
+    "edge_score": 0.973,
+    "coverage": 1.0,
+    "offset_dx": 0,
+    "offset_dy": 4,
+    "shape_score": 0.705,
+    "deep_sim": null,
+    "confidence": 0.755,
+    "status": "PRESENT",
+    "bbox": [
+      760,
+      949,
+      114,
+      92
+    ]
+  },
+  {
+    "stencil": 8,
+    "name": "large_washer_3",
+    "group": "large_washer",
+    "visible_px": 4728,
+    "edge_score": 0.996,
+    "coverage": 1.0,
+    "offset_dx": 0,
+    "offset_dy": 0,
+    "shape_score": null,
+    "deep_sim": null,
+    "confidence": 0.996,
+    "status": "PRESENT",
+    "bbox": [
+      1021,
+      717,
+      124,
+      106
+    ]
+  },
+  {
+    "stencil": 9,
+    "name": "large_washer_2",
+    "group": "large_washer",
+    "visible_px": 6464,
+    "edge_score": 0.762,
+    "coverage": 0.75,
+    "offset_dx": -4,
+    "offset_dy": -2,
+    "shape_score": null,
+    "deep_sim": null,
+    "confidence": 0.76,
+    "status": "PRESENT",
+    "bbox": [
+      1331,
+      440,
+      136,
+      127
+    ]
+  },
+  {
+    "stencil": 10,
+    "name": "large_washer_1",
+    "group": "large_washer",
+    "visible_px": 6664,
+    "edge_score": 0.928,
+    "coverage": 1.0,
+    "offset_dx": -4,
+    "offset_dy": 6,
+    "shape_score": null,
+    "deep_sim": null,
+    "confidence": 0.928,
+    "status": "PRESENT",
+    "bbox": [
+      703,
+      460,
+      141,
+      128
+    ]
+  },
+  {
+    "stencil": 11,
+    "name": "M10_nuts_5",
+    "group": "M10_nuts",
+    "visible_px": 4317,
+    "edge_score": 0.945,
+    "coverage": 1.0,
+    "offset_dx": 8,
+    "offset_dy": 10,
+    "shape_score": 1.0,
+    "deep_sim": null,
+    "confidence": 0.945,
+    "status": "PRESENT",
+    "bbox": [
+      1304,
+      943,
+      75,
+      76
+    ]
+  },
+  {
+    "stencil": 12,
+    "name": "M10_nuts_4",
+    "group": "M10_nuts",
+    "visible_px": 4416,
+    "edge_score": 0.86,
+    "coverage": 0.875,
+    "offset_dx": -4,
+    "offset_dy": 6,
+    "shape_score": 1.0,
+    "deep_sim": null,
+    "confidence": 0.86,
+    "status": "PRESENT",
+    "bbox": [
+      778,
+      970,
+      77,
+      73
+    ]
+  },
+  {
+    "stencil": 13,
+    "name": "M10_nuts_3",
+    "group": "M10_nuts",
+    "visible_px": 5679,
+    "edge_score": 0.944,
+    "coverage": 1.0,
+    "offset_dx": -4,
+    "offset_dy": 6,
+    "shape_score": 1.0,
+    "deep_sim": null,
+    "confidence": 0.944,
+    "status": "PRESENT",
+    "bbox": [
+      1046,
+      737,
+      83,
+      87
+    ]
+  },
+  {
+    "stencil": 14,
+    "name": "M10_nuts_2",
+    "group": "M10_nuts",
+    "visible_px": 6887,
+    "edge_score": 0.81,
+    "coverage": 0.875,
+    "offset_dx": -6,
+    "offset_dy": 12,
+    "shape_score": 1.0,
+    "deep_sim": null,
+    "confidence": 0.81,
+    "status": "PRESENT",
+    "bbox": [
+      1364,
+      465,
+      93,
+      96
+    ]
+  },
+  {
+    "stencil": 15,
+    "name": "M10_nuts_1",
+    "group": "M10_nuts",
+    "visible_px": 7503,
+    "edge_score": 0.895,
+    "coverage": 1.0,
+    "offset_dx": -10,
+    "offset_dy": 12,
+    "shape_score": 1.0,
+    "deep_sim": null,
+    "confidence": 0.895,
+    "status": "PRESENT",
+    "bbox": [
+      725,
+      483,
+      95,
+      104
+    ]
+  },
+  {
+    "stencil": 16,
+    "name": "M8_nuts_3",
+    "group": "M8_nuts",
+    "visible_px": 0,
+    "edge_score": 0,
+    "coverage": 0,
+    "offset_dx": 0,
+    "offset_dy": 0,
+    "shape_score": null,
+    "deep_sim": null,
+    "confidence": 0,
+    "status": "NOT_VISIBLE",
+    "bbox": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "stencil": 17,
+    "name": "M8_nuts_6",
+    "group": "M8_nuts",
+    "visible_px": 0,
+    "edge_score": 0,
+    "coverage": 0,
+    "offset_dx": 0,
+    "offset_dy": 0,
+    "shape_score": null,
+    "deep_sim": null,
+    "confidence": 0,
+    "status": "NOT_VISIBLE",
+    "bbox": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "stencil": 18,
+    "name": "M8_nuts_5",
+    "group": "M8_nuts",
+    "visible_px": 0,
+    "edge_score": 0,
+    "coverage": 0,
+    "offset_dx": 0,
+    "offset_dy": 0,
+    "shape_score": null,
+    "deep_sim": null,
+    "confidence": 0,
+    "status": "NOT_VISIBLE",
+    "bbox": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "stencil": 19,
+    "name": "M8_nuts_4",
+    "group": "M8_nuts",
+    "visible_px": 0,
+    "edge_score": 0,
+    "coverage": 0,
+    "offset_dx": 0,
+    "offset_dy": 0,
+    "shape_score": null,
+    "deep_sim": null,
+    "confidence": 0,
+    "status": "NOT_VISIBLE",
+    "bbox": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "stencil": 20,
+    "name": "M8_nuts_1",
+    "group": "M8_nuts",
+    "visible_px": 2877,
+    "edge_score": 0.953,
+    "coverage": 1.0,
+    "offset_dx": 2,
+    "offset_dy": 6,
+    "shape_score": 1.0,
+    "deep_sim": null,
+    "confidence": 0.953,
+    "status": "PRESENT",
+    "bbox": [
+      1229,
+      300,
+      102,
+      86
+    ]
+  },
+  {
+    "stencil": 21,
+    "name": "M8_nuts_2",
+    "group": "M8_nuts",
+    "visible_px": 0,
+    "edge_score": 0,
+    "coverage": 0,
+    "offset_dx": 0,
+    "offset_dy": 0,
+    "shape_score": null,
+    "deep_sim": null,
+    "confidence": 0,
+    "status": "NOT_VISIBLE",
+    "bbox": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "stencil": 22,
+    "name": "hex nut style 1 gradeab_iso-7_BRep_1.019",
+    "group": "hex nut style 1 gradeab_iso-7_BRep_1",
+    "visible_px": 0,
+    "edge_score": 0,
+    "coverage": 0,
+    "offset_dx": 0,
+    "offset_dy": 0,
+    "shape_score": null,
+    "deep_sim": null,
+    "confidence": 0,
+    "status": "NOT_VISIBLE",
+    "bbox": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "stencil": 23,
+    "name": "hex nut style 1 gradeab_iso-7_BRep_1.020",
+    "group": "hex nut style 1 gradeab_iso-7_BRep_1",
+    "visible_px": 0,
+    "edge_score": 0,
+    "coverage": 0,
+    "offset_dx": 0,
+    "offset_dy": 0,
+    "shape_score": null,
+    "deep_sim": null,
+    "confidence": 0,
+    "status": "NOT_VISIBLE",
+    "bbox": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "stencil": 24,
+    "name": "hex nut style 1 gradeab_iso-7_BRep_1.021",
+    "group": "hex nut style 1 gradeab_iso-7_BRep_1",
+    "visible_px": 0,
+    "edge_score": 0,
+    "coverage": 0,
+    "offset_dx": 0,
+    "offset_dy": 0,
+    "shape_score": null,
+    "deep_sim": null,
+    "confidence": 0,
+    "status": "NOT_VISIBLE",
+    "bbox": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "stencil": 25,
+    "name": "hex nut style 1 gradeab_iso-7_BRep_1.017",
+    "group": "hex nut style 1 gradeab_iso-7_BRep_1",
+    "visible_px": 0,
+    "edge_score": 0,
+    "coverage": 0,
+    "offset_dx": 0,
+    "offset_dy": 0,
+    "shape_score": null,
+    "deep_sim": null,
+    "confidence": 0,
+    "status": "NOT_VISIBLE",
+    "bbox": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "stencil": 26,
+    "name": "hex nut style 1 gradeab_iso-7_BRep_1.018",
+    "group": "hex nut style 1 gradeab_iso-7_BRep_1",
+    "visible_px": 0,
+    "edge_score": 0,
+    "coverage": 0,
+    "offset_dx": 0,
+    "offset_dy": 0,
+    "shape_score": null,
+    "deep_sim": null,
+    "confidence": 0,
+    "status": "NOT_VISIBLE",
+    "bbox": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "stencil": 27,
+    "name": "hex nut style 1 gradeab_iso-7_BRep_1.003",
+    "group": "hex nut style 1 gradeab_iso-7_BRep_1",
+    "visible_px": 0,
+    "edge_score": 0,
+    "coverage": 0,
+    "offset_dx": 0,
+    "offset_dy": 0,
+    "shape_score": null,
+    "deep_sim": null,
+    "confidence": 0,
+    "status": "NOT_VISIBLE",
+    "bbox": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "stencil": 28,
+    "name": "hex nut style 1 gradeab_iso-7_BRep_1.004",
+    "group": "hex nut style 1 gradeab_iso-7_BRep_1",
+    "visible_px": 0,
+    "edge_score": 0,
+    "coverage": 0,
+    "offset_dx": 0,
+    "offset_dy": 0,
+    "shape_score": null,
+    "deep_sim": null,
+    "confidence": 0,
+    "status": "NOT_VISIBLE",
+    "bbox": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "stencil": 29,
+    "name": "hex nut style 1 gradeab_iso-7_BRep_1.001",
+    "group": "hex nut style 1 gradeab_iso-7_BRep_1",
+    "visible_px": 0,
+    "edge_score": 0,
+    "coverage": 0,
+    "offset_dx": 0,
+    "offset_dy": 0,
+    "shape_score": null,
+    "deep_sim": null,
+    "confidence": 0,
+    "status": "NOT_VISIBLE",
+    "bbox": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "stencil": 30,
+    "name": "hex nut style 1 gradeab_iso-7_BRep_1.002",
+    "group": "hex nut style 1 gradeab_iso-7_BRep_1",
+    "visible_px": 0,
+    "edge_score": 0,
+    "coverage": 0,
+    "offset_dx": 0,
+    "offset_dy": 0,
+    "shape_score": null,
+    "deep_sim": null,
+    "confidence": 0,
+    "status": "NOT_VISIBLE",
+    "bbox": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "stencil": 31,
+    "name": "hex nut style 1 gradeab_iso-7_BRep_1.027",
+    "group": "hex nut style 1 gradeab_iso-7_BRep_1",
+    "visible_px": 0,
+    "edge_score": 0,
+    "coverage": 0,
+    "offset_dx": 0,
+    "offset_dy": 0,
+    "shape_score": null,
+    "deep_sim": null,
+    "confidence": 0,
+    "status": "NOT_VISIBLE",
+    "bbox": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "stencil": 32,
+    "name": "hex nut style 1 gradeab_iso-7_BRep_1.028",
+    "group": "hex nut style 1 gradeab_iso-7_BRep_1",
+    "visible_px": 0,
+    "edge_score": 0,
+    "coverage": 0,
+    "offset_dx": 0,
+    "offset_dy": 0,
+    "shape_score": null,
+    "deep_sim": null,
+    "confidence": 0,
+    "status": "NOT_VISIBLE",
+    "bbox": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+]

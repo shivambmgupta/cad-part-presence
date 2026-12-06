@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+data/*.bmp
+data/BG_*.png
+data/FG_*.png
